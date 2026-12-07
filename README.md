@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.svg" width="96" alt="Waveshelf">
+<img src="assets/logo.png" width="96" alt="Waveshelf">
 
 # Waveshelf
 
@@ -42,13 +42,13 @@ Waveshelf разработан для конкурса научно-технич
 
 <div align="center">
 
-<img src="assets/wave.jpg" alt="Моя волна" width="100%">
+<img src="assets/wave.png" alt="Моя волна" width="100%">
 
 <sub><b>Моя волна.</b> Подборка треков под настроение, время суток и ваши лайки.</sub>
 
 <br><br>
 
-<img src="assets/search.jpg" alt="Общий поиск" width="100%">
+<img src="assets/search.png" alt="Общий поиск" width="100%">
 
 <sub><b>Общий поиск.</b> Треки, альбомы, артисты и плейлисты подключённых сервисов.</sub>
 
