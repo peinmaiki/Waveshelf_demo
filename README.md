@@ -133,7 +133,7 @@ Waveshelf разработан для конкурса научно-технич
 
 ## Запуск
 
-Откройте плеер: **https://peinmaiki.github.io/Waveshelf/**
+Откройте плеер: **https://peinmaiki.github.io/Waveshelf_demo/**
 
 <details>
 <summary><b>Запуск на своём компьютере (в том числе без интернета)</b></summary>
