@@ -150,20 +150,6 @@ python -m http.server 8080
 
 </details>
 
-<details>
-<summary><b>Вход в Spotify (необязательно)</b></summary>
-
-<br>
-
-Spotify разрешает вход только через приложение, зарегистрированное самим пользователем, поэтому один раз нужно создать своё.
-
-1. Откройте [Spotify Dashboard](https://developer.spotify.com/dashboard) и нажмите **Create app**. В списке API отметьте **Web API** и **Web Playback SDK**.
-2. В **Redirect URIs** добавьте адрес плеера ровно в том виде, в каком вы его открываете, например `https://peinmaiki.github.io/Waveshelf/`. Без `#...` в конце.
-3. Скопируйте **Client ID**, вставьте его на вкладке «Подключения» плеера и нажмите «Войти в Spotify». **Client Secret вписывать нельзя**, плееру он не нужен.
-
-Пока приложение в режиме разработки, войти могут только добавленные в **Settings → User Management** пользователи. Для полных треков нужен Spotify Premium.
-
-</details>
 
 ## Где хранятся данные
 
