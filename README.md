@@ -8,7 +8,7 @@
 
 Учебный исследовательский проект: музыкальный плеер с адаптивной «умной волной», синтезом музыки в браузере и единым каталогом для разных источников. Работает прямо в браузере, без сервера и установки.
 
-[![Открыть плеер](https://img.shields.io/badge/%E2%96%B6%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D0%BF%D0%BB%D0%B5%D0%B5%D1%80-ffb347?style=for-the-badge&labelColor=0b0d14)](https://peinmaiki.github.io/Waveshelf/)
+[![Открыть плеер](https://img.shields.io/badge/%E2%96%B6%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D0%BF%D0%BB%D0%B5%D0%B5%D1%80-ffb347?style=for-the-badge&labelColor=0b0d14)](https://peinmaiki.github.io/Waveshelf_demo/)
 
 ![Один файл](https://img.shields.io/badge/один_файл-index.html-6c5ce7?style=flat-square)
 ![Без сервера](https://img.shields.io/badge/бэкенд-не_нужен-2ecc71?style=flat-square)
